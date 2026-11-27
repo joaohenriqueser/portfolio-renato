@@ -111,7 +111,7 @@ export const InteractiveModal: React.FC<InteractiveModalProps> = ({
             <div className="bg-[#060812]">
               <iframe
                 ref={iframeRef}
-                src={project.iframeUrl || '/jogo/index.html'}
+                src={project.iframeUrl || './jogo/index.html'}
                 title={project.title}
                 allow="fullscreen; autoplay"
                 className="h-[76vh] w-full border-0"

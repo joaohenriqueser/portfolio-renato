@@ -19,8 +19,8 @@ export const authorProfile = {
   institution: 'Instituto Federal de São Paulo (IFSP) — Campus Birigui',
   semesterStatus: 'Último semestre',
   location: 'Birigui, SP',
-  photoUrl: '/imagens/foto-perfil.jpg',
-  portfolioPdfUrl: '/imagens/portfolio.pdf',
+  photoUrl: './imagens/foto-perfil.jpg',
+  portfolioPdfUrl: './imagens/portfolio.pdf',
   statusText: 'Sistemas para Internet • IFSP Birigui',
   aboutHeadline:
     'Lógica para resolver problemas. Organização para entregar resultados.',
@@ -95,7 +95,7 @@ export const authorProfile = {
       title: 'Cartinha',
       description:
         'Plataforma para criar, publicar e compartilhar páginas românticas personalizadas — fotos, textos, quiz e cupons, entregues como um link exclusivo. Fluxo comercial com personalização sem cadastro e checkout via Mercado Pago.',
-      imageUrl: '/imagens/projeto-cartinha.jpg',
+      imageUrl: './imagens/projeto-cartinha.jpg',
       tags: ['Next.js', 'React', 'Cloudflare Workers', 'Drizzle'],
     },
     {
@@ -104,7 +104,7 @@ export const authorProfile = {
       title: 'FanaticLab 3D',
       description:
         'Site desenvolvido para marca de impressão 3D personalizada (brindes corporativos, decoração, colecionáveis e peças sob medida), com vitrine de produtos, integração para orçamento rápido via WhatsApp e links diretos para Shopee e Mercado Livre.',
-      imageUrl: '/imagens/projeto-fanaticlab.jpg',
+      imageUrl: './imagens/projeto-fanaticlab.jpg',
       tags: ['Desenvolvimento Web', 'UI/UX', 'Catálogo 3D', 'Conversão'],
       url: 'https://fanaticlab3d.com.br/',
       linkLabel: 'fanaticlab3d.com.br',
@@ -115,7 +115,7 @@ export const authorProfile = {
       title: 'Futebolzinho Shop',
       description:
         'Landing page de conversão desenvolvida como freelancer para a venda de uma mini rede de gol dobrável, com planejamento de interface, usabilidade e copy voltados à performance comercial.',
-      imageUrl: '/imagens/projeto-futebolzinho.jpg',
+      imageUrl: './imagens/projeto-futebolzinho.jpg',
       tags: ['Landing Page', 'Freelance', 'Conversão'],
       url: 'https://futebolzinho.shop/',
       linkLabel: 'futebolzinho.shop',
@@ -140,7 +140,7 @@ export const videoProjects: VideoProject[] = [
     subtitle: 'Edição audiovisual, narrativa visual, cortes e finalização de som',
     category: 'video',
     featured: true,
-    videoUrl: '/videos/video-1.mp4',
+    videoUrl: './videos/video-1.mp4',
     posterUrl: '',
     durationLabel: 'Vídeo 01',
     badge: 'Vídeo 01',
@@ -185,7 +185,7 @@ export const videoProjects: VideoProject[] = [
     title: 'Produção em Vídeo #02',
     subtitle: 'Montagem, ritmo visual e trilha sincronizada',
     category: 'video',
-    videoUrl: '/videos/video-2.mp4',
+    videoUrl: './videos/video-2.mp4',
     posterUrl: '',
     durationLabel: 'Vídeo 02',
     badge: 'Vídeo 02',
@@ -238,7 +238,7 @@ export const audioProjects: AudioProject[] = [
     title: 'Comercial em Áudio — Spot Publicitário',
     subtitle: 'Produção de comercial com locução, trilha de fundo e efeitos sonoros',
     category: 'audio',
-    audioUrl: '/audios/audio-1.mp3',
+    audioUrl: './audios/audio-1.mp3',
     durationSeconds: 61,
     durationLabel: '01:01',
     sampleRate: '48 kHz',
@@ -283,9 +283,9 @@ export const interactiveProjects: InteractiveProject[] = [
       'Jogo completo desenvolvido em HTML5 Canvas onde você controla uma nave/núcleo em uma arena cibernética, enfrenta hordas e chefes de setor, coleta XP e escolhe cartas de upgrade para evoluir suas armas automáticas.',
     academicContext:
       'Projeto prático de jogo digital e hipermídia interativa rodando direto no navegador.',
-    demoUrl: '/jogo/index.html',
+    demoUrl: './jogo/index.html',
     repoUrl: '',
-    iframeUrl: '/jogo/index.html',
+    iframeUrl: './jogo/index.html',
     embedMode: 'synesthesia-canvas',
     controlsHint:
       '[WASD ou Setas] Mover • [Espaço ou Shift] Dash • [1, 2, 3] Escolher Upgrade • [M] Áudio • [P] Pausar',
