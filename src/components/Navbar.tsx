@@ -57,7 +57,7 @@ export const Navbar: React.FC<NavbarProps> = ({ activeSection }) => {
               <a
                 key={link.id}
                 href={link.href}
-                className={`relative rounded-xl px-3 py-1.5 text-xs font-medium transition-colors ${
+                className={`relative isolate rounded-xl px-3 py-1.5 text-xs font-medium transition-colors ${
                   isActive
                     ? 'text-zinc-900'
                     : 'text-zinc-500 hover:text-zinc-900'
@@ -67,10 +67,10 @@ export const Navbar: React.FC<NavbarProps> = ({ activeSection }) => {
                   <motion.span
                     layoutId="activeNavIndicator"
                     transition={{ type: 'spring', stiffness: 380, damping: 32 }}
-                    className="absolute inset-0 -z-10 rounded-xl bg-zinc-100 border border-zinc-200/80"
+                    className="absolute inset-0 z-0 rounded-xl bg-zinc-100 border border-zinc-200/80"
                   />
                 )}
-                {link.label}
+                <span className="relative z-10">{link.label}</span>
               </a>
             );
           })}

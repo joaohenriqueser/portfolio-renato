@@ -29,8 +29,8 @@ interface ProjectGridProps {
 const filterTabs: { id: MediaCategory; label: string; icon: React.ReactNode }[] = [
   { id: 'all', label: 'Todos', icon: <Layers className="h-3.5 w-3.5" /> },
   { id: 'video', label: 'Vídeos', icon: <Film className="h-3.5 w-3.5" /> },
-  { id: 'audio', label: 'Comercial (Áudio)', icon: <Headphones className="h-3.5 w-3.5" /> },
-  { id: 'interactive', label: 'Jogo (Neon Survivor)', icon: <Gamepad2 className="h-3.5 w-3.5" /> },
+  { id: 'audio', label: 'Comercial', icon: <Headphones className="h-3.5 w-3.5" /> },
+  { id: 'interactive', label: 'Jogo', icon: <Gamepad2 className="h-3.5 w-3.5" /> },
 ];
 
 export const ProjectGrid: React.FC<ProjectGridProps> = ({
@@ -67,7 +67,7 @@ export const ProjectGrid: React.FC<ProjectGridProps> = ({
           <div
             role="tablist"
             aria-label="Filtrar projetos"
-            className="flex flex-wrap items-center gap-1 rounded-2xl bg-white border border-zinc-200/90 p-1.5 shadow-sm"
+            className="inline-flex w-fit max-w-full flex-wrap sm:flex-nowrap shrink-0 items-center gap-1 rounded-2xl bg-white border border-zinc-200/90 p-1.5 shadow-sm"
           >
             {filterTabs.map((tab) => {
               const isSelected = activeFilter === tab.id;
@@ -78,7 +78,7 @@ export const ProjectGrid: React.FC<ProjectGridProps> = ({
                   role="tab"
                   aria-selected={isSelected}
                   onClick={() => setActiveFilter(tab.id)}
-                  className={`relative inline-flex items-center gap-1.5 rounded-xl px-3.5 py-2 text-xs font-medium transition-colors ${
+                  className={`relative isolate inline-flex items-center gap-1.5 whitespace-nowrap rounded-xl px-3.5 py-2 text-xs font-medium transition-colors ${
                     isSelected
                       ? 'text-white'
                       : 'text-zinc-600 hover:text-zinc-900'
@@ -88,11 +88,13 @@ export const ProjectGrid: React.FC<ProjectGridProps> = ({
                     <motion.span
                       layoutId="activeFilterPill"
                       transition={{ type: 'spring', stiffness: 400, damping: 32 }}
-                      className="absolute inset-0 -z-10 rounded-xl bg-zinc-900"
+                      className="absolute inset-0 z-0 rounded-xl bg-zinc-900"
                     />
                   )}
-                  {tab.icon}
-                  <span>{tab.label}</span>
+                  <span className="relative z-10 inline-flex items-center gap-1.5">
+                    {tab.icon}
+                    <span>{tab.label}</span>
+                  </span>
                 </button>
               );
             })}
