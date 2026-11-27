@@ -1,0 +1,85 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+    color: #18181b;
+    background-color: #f8f7f4;
+  }
+
+  body {
+    background-color: #f8f7f4;
+    color: #18181b;
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #f8f7f4;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #d4d4d8;
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #a1a1aa;
+  }
+}
+
+@layer components {
+  .clean-card {
+    @apply bg-white border border-zinc-200/80 shadow-soft transition-all duration-200;
+  }
+
+  .clean-card-hover {
+    @apply hover:border-zinc-300 hover:shadow-soft-lg;
+  }
+}
+
+/* Custom Range Input for Volume & Audio Controls */
+input[type='range'].studio-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+input[type='range'].studio-slider::-webkit-slider-runnable-track {
+  height: 4px;
+  border-radius: 9999px;
+}
+
+input[type='range'].studio-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 12px;
+  width: 12px;
+  border-radius: 9999px;
+  background: #ffffff;
+  border: 2px solid #18181b;
+  margin-top: -4px;
+  transition: transform 0.15s ease;
+}
+
+input[type='range'].studio-slider:hover::-webkit-slider-thumb {
+  transform: scale(1.15);
+}
+
+input[type='range'].studio-slider::-moz-range-track {
+  height: 4px;
+  border-radius: 9999px;
+}
+
+input[type='range'].studio-slider::-moz-range-thumb {
+  height: 12px;
+  width: 12px;
+  border: 2px solid #18181b;
+  border-radius: 9999px;
+  background: #ffffff;
+  transition: transform 0.15s ease;
+}
